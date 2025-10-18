@@ -1,0 +1,17 @@
+{
+  "name": "biology-tutor-ai",
+  "version": "1.0.0",
+  "description": "Interactive biology lab tutor with AI feedback",
+  "main": "index.html",
+  "scripts": {
+    "start": "serve",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "dependencies": {
+    "@google/generative-ai": "^0.7.0"
+  },
+  "devDependencies": {
+    "serve": "^14.2.0"
+  }
+}
+
